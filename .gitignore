@@ -1,0 +1,6 @@
+node_modules/
+.cache/
+LUMIERE-DES-CEDRES.html
+dist/
+.vercel
+.DS_Store

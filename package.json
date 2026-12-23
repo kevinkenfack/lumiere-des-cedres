@@ -1,0 +1,21 @@
+{
+  "name": "lumiere-des-cedres",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/serve.mjs --port 5175",
+    "build": "node tools/build.mjs",
+    "build:vercel": "node tools/build.mjs && node tools/export.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  },
+  "description": "Un jeu de conduite photoréaliste dans une forêt japonaise. three.js, chaque maillage, texture et son fabriqué en code.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
