@@ -4,3 +4,4 @@ LUMIERE-DES-CEDRES.html
 dist/
 .vercel
 .DS_Store
+.env*
